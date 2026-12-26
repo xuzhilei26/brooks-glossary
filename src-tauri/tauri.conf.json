@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Brooks Glossary",
+  "productName": "Review Desk",
   "version": "1.0.0",
-  "identifier": "com.brookstrading.glossary",
+  "identifier": "com.brookstrading.reviewdesk",
   "build": {
     "frontendDist": "../src"
   },
@@ -11,11 +11,11 @@
     "windows": [
       {
         "label": "main",
-        "title": "Brooks Price Action 缩写术语手册",
-        "width": 1280,
-        "height": 880,
-        "minWidth": 720,
-        "minHeight": 600,
+        "title": "复盘 · Review Desk",
+        "width": 1440,
+        "height": 920,
+        "minWidth": 1120,
+        "minHeight": 700,
         "center": true,
         "resizable": true
       }
@@ -32,7 +32,7 @@
       "icons/128x128.png",
       "icons/icon.ico"
     ],
-    "shortDescription": "Brooks Price Action 缩写术语手册",
-    "longDescription": "156 个 Brooks 价格行为交易缩写的中英对照速查手册，按 11 个交易主题分类，支持中英文搜索与按主题 / 按原字母两种视图。"
+    "shortDescription": "复盘 Review Desk —— 交易复盘桌面软件",
+    "longDescription": "面向价格行为交易者的离线复盘桌面软件：订单记录（对齐复盘大师 30 列导出模板）、每日复盘（评分 / 错误标签 / 四节正文 / 多图 / 关联当天订单）、xlsx 导出与术语管理。"
   }
 }

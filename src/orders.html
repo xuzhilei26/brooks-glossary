@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>订单记录 · 复盘 Review Desk</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="orders" data-title="订单记录">
+<div class="grain" aria-hidden="true"></div>
+<div id="nav-mount"></div>
+
+<div class="app-shell">
+  <div id="topbar-mount"></div>
+  <main class="app-content">
+
+    <div class="page-head reveal">
+      <div>
+        <p class="eyebrow" id="orderEyebrow">TRADE LOG</p>
+        <h1 class="page-title">订单记录</h1>
+        <p class="page-sub">每笔订单按「复盘大师 Online」模板留档；主字段优先，次要字段收在编辑页的「高级字段」里。</p>
+      </div>
+      <div class="page-actions">
+        <button type="button" class="btn btn--secondary" id="exportBtn">
+          <span class="i" data-icon="download"></span>导出 xlsx
+        </button>
+        <a class="btn btn--primary" href="order-edit.html?new=1">
+          <span class="i" data-icon="plus"></span>新增订单
+        </a>
+      </div>
+    </div>
+
+    <section class="card filterbar reveal" style="--d:50ms" aria-label="订单筛选">
+      <div class="field field--grow">
+        <label for="fSearch">搜索</label>
+        <div class="search-box">
+          <span class="i" data-icon="search"></span>
+          <input class="input" id="fSearch" type="search" placeholder="品种、备注或标签，如 ES / H2 / 追高" autocomplete="off">
+        </div>
+      </div>
+      <div class="field">
+        <label for="fType">订单类型</label>
+        <select class="select" id="fType">
+          <option value="">全部类型</option>
+          <option>BUY</option>
+          <option>SELL</option>
+          <option>BUY LIMIT</option>
+          <option>SELL LIMIT</option>
+          <option>SELL STOP</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="fStatus">状态</label>
+        <select class="select" id="fStatus">
+          <option value="">全部状态</option>
+          <option value="Filled">已成交</option>
+          <option value="Cancelled">已取消</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="fConf">信心</label>
+        <select class="select" id="fConf">
+          <option value="">全部信心</option>
+          <option value="High">高</option>
+          <option value="Medium">中</option>
+          <option value="Low">低</option>
+          <option value="NotSet">未设置</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="fFrom">开始日期</label>
+        <input class="input" id="fFrom" type="date" value="">
+      </div>
+      <div class="field">
+        <label for="fTo">结束日期</label>
+        <input class="input" id="fTo" type="date" value="">
+      </div>
+      <button type="button" class="btn btn--ghost" id="fReset">
+        <span class="i" data-icon="rotate-ccw"></span>重置
+      </button>
+    </section>
+
+    <div class="summary-strip reveal" id="summaryStrip" style="--d:90ms" aria-live="polite"></div>
+
+    <section class="card table-card reveal" style="--d:110ms">
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>
+                <button type="button" class="th-sort" data-sort="openTime">开仓时间
+                  <span class="i" data-icon="chevron-down"></span>
+                </button>
+              </th>
+              <th>品种 / 方向</th>
+              <th>开仓 → 平仓</th>
+              <th class="num">
+                <button type="button" class="th-sort" data-sort="points">点数
+                  <span class="i" data-icon="chevron-down"></span>
+                </button>
+              </th>
+              <th class="num">
+                <button type="button" class="th-sort" data-sort="profit">盈亏
+                  <span class="i" data-icon="chevron-down"></span>
+                </button>
+              </th>
+              <th>状态 / 信心</th>
+              <th>截图</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="orderRows">
+            <tr><td colspan="8"><div class="skeleton skeleton--row" style="width:92%"></div><div class="skeleton skeleton--row" style="width:74%"></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pager" id="pager"></div>
+    </section>
+
+  </main>
+</div>
+
+<script src="ui.js"></script>
+<script src="api.js"></script>
+<script src="shell.js"></script>
+<script src="orders.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>复盘详情 · 复盘 Review Desk</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="reviews" data-title="复盘详情">
+<div class="grain" aria-hidden="true"></div>
+<div id="nav-mount"></div>
+
+<div class="app-shell">
+  <div id="topbar-mount"></div>
+  <main class="app-content">
+
+    <div class="page-head reveal">
+      <div>
+        <p class="eyebrow"><a href="reviews.html" style="color:inherit">每日复盘</a> / <span id="rvCrumb">复盘详情</span></p>
+        <h1 class="page-title" id="rvTitle">复盘详情</h1>
+        <p class="page-sub" id="rvSub">加载中…</p>
+      </div>
+      <div class="page-actions" id="reviewActions">
+        <a class="btn btn--secondary" href="reviews.html">
+          <span class="i" data-icon="arrow-left"></span>返回列表
+        </a>
+      </div>
+    </div>
+
+    <div id="reviewRoot">
+      <div class="card card__pad">
+        <div class="skeleton skeleton--row" style="width:50%"></div>
+        <div class="skeleton skeleton--row" style="width:82%"></div>
+        <div class="skeleton skeleton--row" style="width:65%"></div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script src="ui.js"></script>
+<script src="api.js"></script>
+<script src="shell.js"></script>
+<script src="review-detail.js"></script>
+</body>
+</html>

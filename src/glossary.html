@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>术语管理 · 复盘 Review Desk</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="glossary" data-title="术语管理">
+<div class="grain" aria-hidden="true"></div>
+<div id="nav-mount"></div>
+
+<div class="app-shell">
+  <div id="topbar-mount"></div>
+  <main class="app-content">
+
+    <div class="page-head reveal">
+      <div>
+        <p class="eyebrow" id="glossaryEyebrow">GLOSSARY · 156 条</p>
+        <h1 class="page-title">术语管理</h1>
+        <p class="page-sub">保留 Al Brooks 价格行为 <span id="glossarySubCounts">156 条中英对照术语、11 个主题与 5 个字母分组</span>；支持新增、删除，并为每条术语单独设置字体颜色。</p>
+      </div>
+      <div class="page-actions">
+        <button type="button" class="btn btn--primary" id="addTermBtn">
+          <span class="i" data-icon="plus"></span>新增术语
+        </button>
+      </div>
+    </div>
+
+    <div class="glossary-layout reveal" style="--d:50ms">
+
+      <aside class="card glossary-cats" id="catNav" aria-label="术语主题"></aside>
+
+      <section class="card glossary-main">
+        <div class="glossary-toolbar">
+          <div class="search-box">
+            <span class="i" data-icon="search"></span>
+            <input class="input" id="termSearch" type="search" placeholder="搜索缩写、中文或英文，按 / 聚焦" autocomplete="off">
+          </div>
+          <div class="view-toggle" role="group" aria-label="视图切换">
+            <button type="button" data-view="theme" class="is-active">按主题</button>
+            <button type="button" data-view="alpha">按字母</button>
+          </div>
+          <span class="term-result-count" id="termCount">—</span>
+        </div>
+        <div class="term-scroll" id="termList">
+          <div class="skeleton skeleton--row" style="width:80%"></div>
+          <div class="skeleton skeleton--row" style="width:64%"></div>
+        </div>
+      </section>
+
+      <aside class="card term-detail" id="termDetail" aria-live="polite"></aside>
+
+    </div>
+
+  </main>
+</div>
+
+<script src="ui.js"></script>
+<script src="api.js"></script>
+<script src="shell.js"></script>
+<script src="glossary.js"></script>
+</body>
+</html>

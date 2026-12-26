@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>订单编辑 · 复盘 Review Desk</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="orders" data-title="订单编辑">
+<div class="grain" aria-hidden="true"></div>
+<div id="nav-mount"></div>
+
+<div class="app-shell">
+  <div id="topbar-mount"></div>
+  <main class="app-content">
+
+    <div class="page-head reveal">
+      <div>
+        <p class="eyebrow"><a href="orders.html" style="color:inherit">订单记录</a> / <span id="editCrumb">新增订单</span></p>
+        <h1 class="page-title" id="editTitle">新增订单</h1>
+        <p class="page-sub" id="editSub">记录一笔做单：主字段在前，30 列模板中的次要字段收在「高级字段」。</p>
+      </div>
+      <div class="page-actions">
+        <a class="btn btn--secondary" href="orders.html">取消</a>
+        <button type="submit" form="orderForm" class="btn btn--primary" id="saveBtnTop">
+          <span class="i" data-icon="save"></span>保存订单
+        </button>
+      </div>
+    </div>
+
+    <form id="orderForm" novalidate>
+      <div class="edit-grid">
+
+        <div class="edit-main">
+
+          <section class="card form-section reveal" style="--d:40ms">
+            <div class="form-section__head">
+              <span class="step-no">01</span>
+              <div><h2 class="card-title">基本信息</h2><p class="card-sub">品种、方向与合约规格</p></div>
+            </div>
+            <div class="form-section__body">
+              <div class="form-grid form-grid--3">
+                <div class="field">
+                  <label for="fSymbol">品种代码 <span class="req">*</span></label>
+                  <input class="input" id="fSymbol" list="symbolList" placeholder="ES" autocomplete="off" required>
+                  <datalist id="symbolList"><option value="ES"></option><option value="NQ"></option><option value="CL"></option><option value="GC"></option></datalist>
+                </div>
+                <div class="field">
+                  <label for="fOrderType">订单类型 <span class="req">*</span></label>
+                  <select class="select" id="fOrderType" required>
+                    <option>BUY</option><option>SELL</option><option>BUY LIMIT</option><option>SELL LIMIT</option><option>SELL STOP</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="fStatus">订单状态</label>
+                  <select class="select" id="fStatus">
+                    <option>Filled</option><option>Cancelled</option><option>None</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="fLots">手数 <span class="req">*</span></label>
+                  <input class="input" id="fLots" type="number" min="0.01" step="0.01" value="1" required>
+                </div>
+                <div class="field">
+                  <label for="fLotSize">合约乘数 lotSize</label>
+                  <input class="input" id="fLotSize" type="number" step="1" value="50">
+                  <span class="hint">ES 为 50 美元 / 点</span>
+                </div>
+                <div class="field">
+                  <label for="fUnit">点数单位 displayUnitLabel</label>
+                  <select class="select" id="fUnit"><option value="ticks">ticks</option><option value="points">points</option></select>
+                </div>
+                <div class="field">
+                  <label for="fDecimals">小数位 decimals</label>
+                  <input class="input" id="fDecimals" type="number" min="0" max="6" step="1" value="2">
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="card form-section reveal" style="--d:80ms">
+            <div class="form-section__head">
+              <span class="step-no">02</span>
+              <div><h2 class="card-title">时间与价格</h2><p class="card-sub">时间按 YYYY-MM-DD HH:MM:SS 导出；未设置的 sl / tp 写 0</p></div>
+            </div>
+            <div class="form-section__body">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="fOpenTime">开仓时间 <span class="req">*</span></label>
+                  <input class="input" id="fOpenTime" type="datetime-local" step="1" required>
+                </div>
+                <div class="field">
+                  <label for="fCloseTime">平仓时间</label>
+                  <input class="input" id="fCloseTime" type="datetime-local" step="1">
+                </div>
+                <div class="field">
+                  <label for="fOpenPrice">开仓价 openPrice <span class="req">*</span></label>
+                  <input class="input" id="fOpenPrice" type="number" step="0.01" placeholder="7479.50" required>
+                </div>
+                <div class="field">
+                  <label for="fClosePrice">平仓价 closePrice</label>
+                  <input class="input" id="fClosePrice" type="number" step="0.01" placeholder="7487.50">
+                </div>
+                <div class="field">
+                  <label for="fMarketPrice">平仓市价 marketPrice</label>
+                  <input class="input" id="fMarketPrice" type="number" step="0.01" placeholder="7487.50">
+                </div>
+                <div class="field">
+                  <label for="fSl">止损价 sl</label>
+                  <input class="input" id="fSl" type="number" step="0.01" placeholder="0">
+                  <span class="hint">未设置填 0</span>
+                </div>
+                <div class="field">
+                  <label for="fTp">止盈价 tp</label>
+                  <input class="input" id="fTp" type="number" step="0.01" placeholder="0">
+                  <span class="hint">未设置填 0</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="card form-section reveal" style="--d:120ms">
+            <div class="form-section__head">
+              <span class="step-no">03</span>
+              <div><h2 class="card-title">结果与成本</h2><p class="card-sub">盈亏、点数、佣金与信心</p></div>
+            </div>
+            <div class="form-section__body">
+              <div class="form-grid form-grid--3">
+                <div class="field">
+                  <label for="fPoints">点数 points</label>
+                  <input class="input" id="fPoints" type="number" step="0.01" value="0">
+                </div>
+                <div class="field">
+                  <label for="fProfit">盈亏 profit</label>
+                  <input class="input" id="fProfit" type="number" step="0.01" value="0">
+                  <span class="hint">账户货币金额，亏损为负数</span>
+                </div>
+                <div class="field">
+                  <label for="fCommision">佣金 commision</label>
+                  <input class="input" id="fCommision" type="number" step="0.01" value="0">
+                  <span class="hint">模板原始拼写为单 m</span>
+                </div>
+                <div class="field">
+                  <label for="fSwap">库存费 swap</label>
+                  <input class="input" id="fSwap" type="number" step="0.01" value="0">
+                </div>
+                <div class="field">
+                  <label for="fConfidence">信心等级</label>
+                  <select class="select" id="fConfidence">
+                    <option value="High">High · 高</option>
+                    <option value="Medium">Medium · 中</option>
+                    <option value="Low">Low · 低</option>
+                    <option value="NotSet">NotSet · 未设置</option>
+                  </select>
+                </div>
+                <div class="field span-2">
+                  <label for="tagEntry">标签 tags</label>
+                  <div class="chip-input" id="tagChips">
+                    <input id="tagEntry" placeholder="输入后回车，如 H2 / 强趋势 / 追单" autocomplete="off">
+                  </div>
+                  <span class="hint">导出时用英文逗号拼接，例如 H2,强趋势</span>
+                </div>
+                <div class="field span-2">
+                  <label for="fComment">备注 comment</label>
+                  <textarea class="textarea" id="fComment" placeholder="入场理由、当时的判断、离场原因…"></textarea>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <details class="card form-section reveal" style="--d:160ms">
+            <summary class="adv-toggle">
+              <span>高级字段 · 导出模板中的其余列</span>
+              <span class="i" data-icon="chevron-down"></span>
+            </summary>
+            <div class="adv-body">
+              <div class="form-grid form-grid--3">
+                <div class="field">
+                  <label for="fMinDistance">最小挂单距离 minDistanceToPrice</label>
+                  <input class="input" id="fMinDistance" type="number" step="0.01" value="0">
+                </div>
+                <div class="field">
+                  <label for="fMagic">魔术编号 magicNumber</label>
+                  <input class="input" id="fMagic" type="number" step="1" value="0">
+                </div>
+                <div class="field">
+                  <label for="fEa">EA 名称 ea</label>
+                  <input class="input" id="fEa" type="text" placeholder="无则留空">
+                </div>
+                <div class="field">
+                  <label>是否 EA 开仓 openedByEA</label>
+                  <label class="switch"><input type="checkbox" id="fOpenedByEA"><span class="track"></span><span class="switch-label">手动开仓 / EA 开仓</span></label>
+                </div>
+                <div class="field">
+                  <label>是否模拟单 isGhost</label>
+                  <label class="switch"><input type="checkbox" id="fIsGhost"><span class="track"></span><span class="switch-label">模拟单不参与真实统计</span></label>
+                </div>
+                <div class="field">
+                  <label>是否复权 backadjustment</label>
+                  <label class="switch"><input type="checkbox" id="fBackadj"><span class="track"></span><span class="switch-label">连续合约复权</span></label>
+                </div>
+                <div class="field span-2">
+                  <label>检查清单 checklist</label>
+                  <div class="check-list" id="checkList">
+                    <label class="check-item"><input type="checkbox" value="趋势方向已确认">趋势方向已确认</label>
+                    <label class="check-item"><input type="checkbox" value="信号 K 线收盘">信号 K 线收盘</label>
+                    <label class="check-item"><input type="checkbox" value="止损在信号 K 线外">止损在信号 K 线外</label>
+                    <label class="check-item"><input type="checkbox" value="目标位 ≥ 2R">目标位 ≥ 2R</label>
+                    <label class="check-item"><input type="checkbox" value="仓位符合计划">仓位符合计划</label>
+                    <label class="check-item"><input type="checkbox" value="截图已归档">截图已归档</label>
+                  </div>
+                  <span class="hint">导出时用 | 连接已勾选项</span>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <div class="save-bar reveal" style="--d:200ms">
+            <span class="save-bar__hint"><span class="i" data-icon="check-circle"></span>保存后自动同步到订单列表、概览与导出模板</span>
+            <div class="save-bar__actions">
+              <a class="btn btn--ghost" href="orders.html">取消</a>
+              <button type="submit" class="btn btn--primary" id="saveBtn">
+                <span class="i" data-icon="save"></span>保存订单
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <aside class="edit-side">
+          <section class="card reveal" style="--d:60ms">
+            <div class="card__head">
+              <div><h2 class="card-title">截图</h2><p class="card-sub">外部画好的 K 线图 · 可查看大图</p></div>
+              <span class="pill-note" id="shotCount">0 张</span>
+            </div>
+            <div class="card__body">
+              <div class="upload-grid" id="shotGrid"></div>
+              <label class="dropzone" for="shotInput" style="margin-top:10px">
+                <span class="i" data-icon="upload"></span>
+                <strong>上传截图</strong>
+                <span>PNG / JPG，自动压缩后本地保存</span>
+                <input type="file" id="shotInput" accept="image/*" multiple hidden>
+              </label>
+            </div>
+          </section>
+
+          <section class="card reveal" style="--d:100ms">
+            <div class="card__head">
+              <div><h2 class="card-title">导出对齐</h2><p class="card-sub">复盘大师 Online · 30 列</p></div>
+            </div>
+            <div class="card__body">
+              <div class="side-note">
+                <strong>30 列固定表头</strong><br>
+                日期写成 <code class="mono">YYYY-MM-DD HH:MM:SS</code>；sl / tp 未设置写 0；布尔值写 true / false；佣金列名保持 <code class="mono">commision</code>。
+              </div>
+              <button type="button" class="btn btn--secondary btn--sm btn--block" id="previewFields" style="margin-top:10px">
+                <span class="i" data-icon="file-spreadsheet"></span>预览导出字段
+              </button>
+            </div>
+          </section>
+
+          <section class="card reveal" style="--d:140ms">
+            <div class="card__head">
+              <div><h2 class="card-title">关联复盘</h2><p class="card-sub">按开仓日期归入当天复盘</p></div>
+            </div>
+            <div class="card__body">
+              <div id="relatedReview" class="side-note">保存后按开仓日期自动关联。</div>
+            </div>
+          </section>
+        </aside>
+
+      </div>
+    </form>
+
+  </main>
+</div>
+
+<script src="ui.js"></script>
+<script src="api.js"></script>
+<script src="shell.js"></script>
+<script src="order-edit.js"></script>
+</body>
+</html>

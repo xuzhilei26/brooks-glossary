@@ -1,0 +1,18 @@
+[package]
+name = "review-core"
+version = "1.0.0"
+description = "复盘 Review Desk 核心业务：模型、SQLite 持久化、内置词库种子与 xlsx 导出（不依赖 Tauri / 图形系统库）"
+edition = "2021"
+rust-version = "1.96"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.44", features = ["bundled"] }
+# rustc 1.96 下 rust_xlsxwriter 最新版（0.107）不兼容，按 MSRV 回退锁定 0.90.x（解析为 0.90.2）
+rust_xlsxwriter = "0.90"
+chrono = "0.4"
+base64 = "0.23"
+
+[dev-dependencies]
+calamine = "0.41"
