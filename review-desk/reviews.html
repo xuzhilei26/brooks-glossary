@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日复盘 · 复盘 Review Desk</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="reviews" data-title="每日复盘">
+<div class="grain" aria-hidden="true"></div>
+<div id="nav-mount"></div>
+
+<div class="app-shell">
+  <div id="topbar-mount"></div>
+  <main class="app-content">
+
+    <div class="page-head reveal">
+      <div>
+        <p class="eyebrow">DAILY REVIEW · 按天记录</p>
+        <h1 class="page-title">每日复盘</h1>
+        <p class="page-sub">每天一篇，固定四个小节：市场背景、今日执行、主要错误、明日改进。</p>
+      </div>
+      <div class="page-actions">
+        <a class="btn btn--primary" href="review-edit.html?new=1&amp;date=2026-12-26">
+          <span class="i" data-icon="plus"></span>写今日复盘
+        </a>
+      </div>
+    </div>
+
+    <div class="review-stats reveal" style="--d:40ms">
+      <article class="card metric" style="--metric-accent:var(--rust)">
+        <p class="metric__label">已写复盘</p>
+        <p class="metric__value" id="rsCount">—<small>篇</small></p>
+        <p class="metric__meta" id="rsCountMeta">加载中</p>
+      </article>
+      <article class="card metric" style="--metric-accent:var(--gold)">
+        <p class="metric__label">平均评分</p>
+        <p class="metric__value" id="rsAvg">—</p>
+        <p class="metric__meta" id="rsAvgMeta">满分 5 星</p>
+      </article>
+      <article class="card metric" style="--metric-accent:var(--danger)">
+        <p class="metric__label">最常见错误</p>
+        <p class="metric__value" id="rsTopTag" style="font-size:20px">—</p>
+        <p class="metric__meta" id="rsTopTagMeta">加载中</p>
+      </article>
+      <article class="card metric" style="--metric-accent:var(--pine)">
+        <p class="metric__label">连续复盘</p>
+        <p class="metric__value" id="rsStreak">—<small>天</small></p>
+        <p class="metric__meta" id="rsStreakMeta">加载中</p>
+      </article>
+    </div>
+
+    <div id="missingReview"></div>
+
+    <section class="card filterbar reveal" style="--d:80ms" aria-label="复盘筛选">
+      <div class="field field--grow">
+        <label for="rvSearch">搜索复盘</label>
+        <div class="search-box">
+          <span class="i" data-icon="search"></span>
+          <input class="input" id="rvSearch" type="search" placeholder="标题、正文或标签，如 H2 / 追单 / 区间" autocomplete="off">
+        </div>
+      </div>
+      <div class="field">
+        <label for="rvScore">评分</label>
+        <select class="select" id="rvScore">
+          <option value="">全部评分</option>
+          <option value="5">5 星</option>
+          <option value="4">4 星</option>
+          <option value="3">3 星</option>
+          <option value="2">2 星</option>
+          <option value="1">1 星</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="rvSort">排序</label>
+        <select class="select" id="rvSort">
+          <option value="date-desc">日期：新 → 旧</option>
+          <option value="date-asc">日期：旧 → 新</option>
+          <option value="score-desc">评分：高 → 低</option>
+        </select>
+      </div>
+      <button type="button" class="btn btn--ghost" id="rvReset">
+        <span class="i" data-icon="rotate-ccw"></span>重置
+      </button>
+    </section>
+
+    <div class="summary-strip reveal" id="rvSummary" style="--d:100ms"></div>
+
+    <div class="review-list reveal" id="reviewList" style="--d:120ms">
+      <div class="card card__pad"><div class="skeleton skeleton--row" style="width:70%"></div><div class="skeleton skeleton--row" style="width:45%"></div></div>
+    </div>
+
+  </main>
+</div>
+
+<script src="mock.js"></script>
+<script src="store.js"></script>
+<script src="shell.js"></script>
+<script src="ui.js"></script>
+<script src="api.js"></script>
+<script src="reviews.js"></script>
+</body>
+</html>

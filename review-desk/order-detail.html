@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>订单详情 · 复盘 Review Desk</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="orders" data-title="订单详情">
+<div class="grain" aria-hidden="true"></div>
+<div id="nav-mount"></div>
+
+<div class="app-shell">
+  <div id="topbar-mount"></div>
+  <main class="app-content">
+
+    <div class="page-head reveal">
+      <div>
+        <p class="eyebrow"><a href="orders.html" style="color:inherit">订单记录</a> / <span id="detailCrumb">订单详情</span></p>
+        <h1 class="page-title" id="detailTitle">订单详情</h1>
+        <p class="page-sub" id="detailSub">加载中…</p>
+      </div>
+      <div class="page-actions" id="detailActions">
+        <a class="btn btn--secondary" href="orders.html">
+          <span class="i" data-icon="arrow-left"></span>返回列表
+        </a>
+      </div>
+    </div>
+
+    <div id="detailRoot">
+      <div class="card card__pad">
+        <div class="skeleton skeleton--row" style="width:60%"></div>
+        <div class="skeleton skeleton--row" style="width:80%"></div>
+        <div class="skeleton skeleton--row" style="width:45%"></div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script src="mock.js"></script>
+<script src="store.js"></script>
+<script src="shell.js"></script>
+<script src="ui.js"></script>
+<script src="api.js"></script>
+<script src="order-detail.js"></script>
+</body>
+</html>

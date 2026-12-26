@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>复盘编辑 · 复盘 Review Desk</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="reviews" data-title="复盘编辑">
+<div class="grain" aria-hidden="true"></div>
+<div id="nav-mount"></div>
+
+<div class="app-shell">
+  <div id="topbar-mount"></div>
+  <main class="app-content">
+
+    <div class="page-head reveal">
+      <div>
+        <p class="eyebrow"><a href="reviews.html" style="color:inherit">每日复盘</a> / <span id="rvCrumb">新建复盘</span></p>
+        <h1 class="page-title" id="rvTitle">写今日复盘</h1>
+        <p class="page-sub" id="rvSub">按固定四节记录：市场背景、今日执行、主要错误、明日改进。</p>
+      </div>
+      <div class="page-actions">
+        <a class="btn btn--secondary" href="reviews.html">取消</a>
+        <button type="submit" form="reviewForm" class="btn btn--primary" id="rvSaveTop">
+          <span class="i" data-icon="save"></span>保存复盘
+        </button>
+      </div>
+    </div>
+
+    <form id="reviewForm" novalidate>
+      <div class="edit-grid">
+
+        <div class="edit-main">
+
+          <section class="card form-section reveal" style="--d:40ms">
+            <div class="form-section__head">
+              <span class="step-no">01</span>
+              <div><h2 class="card-title">日期与评分</h2><p class="card-sub">一天一篇；评分用于回看执行质量</p></div>
+            </div>
+            <div class="form-section__body">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="rvDate">复盘日期 <span class="req">*</span></label>
+                  <input class="input" id="rvDate" type="date" required>
+                </div>
+                <div class="field">
+                  <label for="rvTitleInput">标题 <span class="req">*</span></label>
+                  <input class="input" id="rvTitleInput" type="text" placeholder="一句话概括今天，如「追单与提前止盈，把好趋势做坏」" required>
+                </div>
+                <div class="field span-2">
+                  <label>今日评分</label>
+                  <div class="score-picker" id="scorePicker">
+                    <button type="button" class="score-btn" data-score="1" aria-label="1 星">1</button>
+                    <button type="button" class="score-btn" data-score="2" aria-label="2 星">2</button>
+                    <button type="button" class="score-btn" data-score="3" aria-label="3 星">3</button>
+                    <button type="button" class="score-btn" data-score="4" aria-label="4 星">4</button>
+                    <button type="button" class="score-btn" data-score="5" aria-label="5 星">5</button>
+                    <span class="score-label" id="scoreLabel">一般</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="card form-section reveal" style="--d:80ms">
+            <div class="form-section__head">
+              <span class="step-no">02</span>
+              <div><h2 class="card-title">错误标签</h2><p class="card-sub">可多选；概览与列表会统计高频错误</p></div>
+            </div>
+            <div class="form-section__body">
+              <div class="tag-picker" id="tagPicker">
+                <button type="button" class="tag-pick" data-tag="追单">追单</button>
+                <button type="button" class="tag-pick" data-tag="过度交易">过度交易</button>
+                <button type="button" class="tag-pick" data-tag="提前止盈">提前止盈</button>
+                <button type="button" class="tag-pick" data-tag="止损过近">止损过近</button>
+                <button type="button" class="tag-pick" data-tag="情绪化">情绪化</button>
+                <button type="button" class="tag-pick" data-tag="错过入场">错过入场</button>
+                <button type="button" class="tag-pick" data-tag="逆势">逆势</button>
+                <button type="button" class="tag-pick" data-tag="复盘不具体">复盘不具体</button>
+                <button type="button" class="tag-pick" data-tag="空仓">空仓</button>
+                <button type="button" class="tag-pick" data-tag="按计划">按计划</button>
+                <button type="button" class="tag-pick" data-tag="耐心">耐心</button>
+              </div>
+              <div class="chip-input" id="tagSelected" style="margin-top:10px">
+                <input id="customTag" placeholder="自定义标签，回车添加" autocomplete="off">
+              </div>
+            </div>
+          </section>
+
+          <section class="card form-section reveal" style="--d:120ms">
+            <div class="form-section__head">
+              <span class="step-no">03</span>
+              <div><h2 class="card-title">复盘正文</h2><p class="card-sub">四个固定小节，至少填写一节</p></div>
+            </div>
+            <div class="form-section__body" style="display:flex;flex-direction:column;gap:16px">
+              <div class="field">
+                <label for="secMarket">市场背景</label>
+                <textarea class="textarea" id="secMarket" placeholder="今天的趋势 / 区间、关键价位、开盘与午盘的变化…"></textarea>
+                <span class="hint" data-count-for="secMarket">0 字</span>
+              </div>
+              <div class="field">
+                <label for="secExecution">今日执行</label>
+                <textarea class="textarea" id="secExecution" placeholder="逐笔写：哪几笔按计划、哪几笔偏离计划，结果如何…"></textarea>
+                <span class="hint" data-count-for="secExecution">0 字</span>
+              </div>
+              <div class="field">
+                <label for="secMistakes">主要错误</label>
+                <textarea class="textarea" id="secMistakes" placeholder="只写最关键的 1–3 个错误，以及当时的情绪和触发点…"></textarea>
+                <span class="hint" data-count-for="secMistakes">0 字</span>
+              </div>
+              <div class="field">
+                <label for="secImprove">明日改进</label>
+                <textarea class="textarea" id="secImprove" placeholder="给下一个交易日留一条可执行的规则，越具体越好…"></textarea>
+                <span class="hint" data-count-for="secImprove">0 字</span>
+              </div>
+            </div>
+          </section>
+
+          <div class="save-bar reveal" style="--d:160ms">
+            <span class="save-bar__hint"><span class="i" data-icon="check-circle"></span>保存后会出现在复盘列表、首页节奏与关联订单中</span>
+            <div class="save-bar__actions">
+              <a class="btn btn--ghost" href="reviews.html">取消</a>
+              <button type="submit" class="btn btn--primary" id="rvSave">
+                <span class="i" data-icon="save"></span>保存复盘
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <aside class="edit-side">
+          <section class="card reveal" style="--d:60ms">
+            <div class="card__head">
+              <div><h2 class="card-title">关联订单</h2><p class="card-sub" id="linkSub">当天的订单</p></div>
+              <span class="pill-note" id="linkCount">0 笔</span>
+            </div>
+            <div class="card__body">
+              <div class="link-order-list" id="linkOrders"></div>
+            </div>
+          </section>
+
+          <section class="card reveal" style="--d:100ms">
+            <div class="card__head">
+              <div><h2 class="card-title">截图</h2><p class="card-sub">可附多张 K 线图</p></div>
+              <span class="pill-note" id="rvShotCount">0 张</span>
+            </div>
+            <div class="card__body">
+              <div class="upload-grid" id="rvShotGrid"></div>
+              <label class="dropzone" for="rvShotInput" style="margin-top:10px">
+                <span class="i" data-icon="upload"></span>
+                <strong>上传截图</strong>
+                <span>支持多选，自动压缩后本地保存</span>
+                <input type="file" id="rvShotInput" accept="image/*" multiple hidden>
+              </label>
+              <button type="button" class="btn btn--ghost btn--sm btn--block" id="rvAddSample" style="margin-top:6px">
+                <span class="i" data-icon="image"></span>添加示例图表
+              </button>
+            </div>
+          </section>
+
+          <section class="card reveal" style="--d:140ms">
+            <div class="card__head"><div><h2 class="card-title">写法提示</h2><p class="card-sub">面向下一次交易</p></div></div>
+            <div class="card__body">
+              <div class="side-note"><strong>写事实，不写评价。</strong><br>「18:14 追多，止损 3 跳」比「今天做得不好」更有用。</div>
+              <div class="side-note"><strong>只留一条改进。</strong><br>规则太多等于没有规则，明天只验证一条。</div>
+            </div>
+          </section>
+        </aside>
+
+      </div>
+    </form>
+
+  </main>
+</div>
+
+<script src="mock.js"></script>
+<script src="store.js"></script>
+<script src="shell.js"></script>
+<script src="ui.js"></script>
+<script src="api.js"></script>
+<script src="review-edit.js"></script>
+</body>
+</html>
