@@ -1,0 +1,1184 @@
+{
+  "source": "https://www.brookstradingcourse.com/brooks-price-action-abbreviations/",
+  "extractedAt": "2026-12-26",
+  "sections": [
+    "17t to DT",
+    "EB to HST",
+    "ib to NW",
+    "OB to RS",
+    "S to W"
+  ],
+  "categories": [
+    {
+      "id": "trend",
+      "zh": "趋势与方向",
+      "en": "Trend & Direction",
+      "color": "#1c5d4a",
+      "desc": "判断市场处于多头、空头还是趋势恢复状态的方向性术语。"
+    },
+    {
+      "id": "bar",
+      "zh": "K 线与信号",
+      "en": "Bars & Signals",
+      "color": "#b0532a",
+      "desc": "单根或连续 K 线的形态命名，以及买卖信号 K 线与入场后的跟随 K 线。"
+    },
+    {
+      "id": "entry",
+      "zh": "回调与入场",
+      "en": "Pullback & Entry",
+      "color": "#2f5d7c",
+      "desc": "趋势中的回调计数（H1–H4 / L1–L4）与多空双方的挂单、入场位置和容忍度。"
+    },
+    {
+      "id": "breakout",
+      "zh": "突破与陷阱",
+      "en": "Breakout & Traps",
+      "color": "#c8451c",
+      "desc": "突破的成立、失败与回测，以及围绕目标点数设置的整数跳数陷阱。"
+    },
+    {
+      "id": "range",
+      "zh": "区间与市场状态",
+      "en": "Range & Market State",
+      "color": "#8a6a1f",
+      "desc": "交易区间、限价单市场、多空博弈状态与各类交易日型。"
+    },
+    {
+      "id": "reversal",
+      "zh": "反转信号",
+      "en": "Reversal Signals",
+      "color": "#7a2e3a",
+      "desc": "高潮、衰竭、失望的多空头以及各类趋势反转、开盘反转与日内反转。"
+    },
+    {
+      "id": "pattern",
+      "zh": "图表形态",
+      "en": "Chart Patterns",
+      "color": "#5a4a7a",
+      "desc": "双顶双底、楔形、三角形、头肩形、旗形、通道等经典结构形态。"
+    },
+    {
+      "id": "gaps",
+      "zh": "均线与缺口",
+      "en": "Moving Average & Gaps",
+      "color": "#3b6e6a",
+      "desc": "移动平均线、均线缺口 K 线以及各类价格缺口与测量缺口。"
+    },
+    {
+      "id": "level",
+      "zh": "价位与结构",
+      "en": "Price Levels & Structure",
+      "color": "#8c5a10",
+      "desc": "日内、前日、历史与摆动高低点，支撑阻力、测量移动、磁吸位与目标位。"
+    },
+    {
+      "id": "session",
+      "zh": "时段与事件",
+      "en": "Session & Events",
+      "color": "#56606a",
+      "desc": "开盘与收盘时点、Globex 时段高低点及美联储议息等重要事件。"
+    },
+    {
+      "id": "risk",
+      "zh": "风险管理",
+      "en": "Risk & Trade Management",
+      "color": "#4a6b2f",
+      "desc": "成功概率、交易者方程、盈亏比、目标位与分批建仓等仓位管理概念。"
+    }
+  ],
+  "entries": [
+    {
+      "abbr": "17t",
+      "zh": "17 跳陷阱：用停止单入场的交易者通常需要 18 跳才能赚到 4 个点，价格在 17 跳处止步，恰好把差一点到目标的交易者困住。许多人会离场，有时因此引发反转。",
+      "en": "17 Tick Trap. Trader entering with stop order usually needs 18 ticks to make 4 points. Stopping at 17 ticks traps traders just shy of goal. Many will exit, sometimes creating reversal",
+      "cat": "breakout",
+      "sec": 0
+    },
+    {
+      "abbr": "20GB",
+      "zh": "二十根缺口 K 线：连续约 20 根 K 线都未触及移动平均线。",
+      "en": "Twenty Gap Bars, about 20 consecutive bars that have not touched the moving average",
+      "cat": "gaps",
+      "sec": 0
+    },
+    {
+      "abbr": "41t",
+      "zh": "41 跳陷阱：用停止单入场的交易者通常需要 42 跳才能赚到 10 个点，价格在 41 跳处止步，恰好把差一点到目标的交易者困住。许多人会离场。",
+      "en": "41 Tick Trap. Trader entering with stop order usually needs 42 ticks to make 10 points. Stopping at 41 ticks traps traders just shy of goal. Many will exit",
+      "cat": "breakout",
+      "sec": 0
+    },
+    {
+      "abbr": "5t",
+      "zh": "5 跳陷阱：用停止单入场的交易者通常需要 6 跳才能赚到 1 个点，价格在 5 跳处止步，恰好把差一点到目标的交易者困住。许多人会离场，有时因此引发反转。",
+      "en": "5 Tick Trap. Trader entering with stop order usually needs 6 ticks to make 1 point. Stopping at 5 ticks traps traders just shy of goal. Many will exit, sometimes creating reversal",
+      "cat": "breakout",
+      "sec": 0
+    },
+    {
+      "abbr": "9t",
+      "zh": "9 跳陷阱：用停止单入场的交易者通常需要 10 跳才能赚到 2 个点，价格在 9 跳处止步，恰好把差一点到目标的交易者困住。许多人会离场，有时因此引发反转。",
+      "en": "9 Tick Trap. Trader entering with stop order usually needs 10 ticks to make 2 points. Stopping at 9 ticks traps traders just shy of goal. Many will exit, sometimes creating reversal",
+      "cat": "breakout",
+      "sec": 0
+    },
+    {
+      "abbr": "AIL",
+      "zh": "始终看多（Always In Long）：市场始终处于多头方向。",
+      "en": "Always In Long",
+      "cat": "trend",
+      "sec": 0
+    },
+    {
+      "abbr": "AIS",
+      "zh": "始终看空（Always In Short）：市场始终处于空头方向。",
+      "en": "Always In Short",
+      "cat": "trend",
+      "sec": 0
+    },
+    {
+      "abbr": "AODD",
+      "zh": "近似外包下跌日：先从昨日高点上方反转向下，在略高于昨日低点处出现卖出高潮，随后反转向上。",
+      "en": "Almost Outside Down Day is a reversal down from above yesterday’s high and a sell climax to just above yesterday’s low and a reversal up",
+      "cat": "range",
+      "sec": 0
+    },
+    {
+      "abbr": "AOUD",
+      "zh": "近似外包上涨日：先从昨日低点下方反转向上，在略低于昨日高点处出现买入高潮，随后反转向下。",
+      "en": "Almost Outside Up Day is a reversal up from below yesterday’s low and a buy climax to just below yesterday’s high and a reversal down",
+      "cat": "range",
+      "sec": 0
+    },
+    {
+      "abbr": "ATH",
+      "zh": "历史最高点（All Time High）。",
+      "en": "All Time High",
+      "cat": "level",
+      "sec": 0
+    },
+    {
+      "abbr": "B",
+      "zh": "买入或做多（Buy / Long），具体含义视语境而定。",
+      "en": "Buy or Long, depending on context",
+      "cat": "entry",
+      "sec": 0
+    },
+    {
+      "abbr": "BA",
+      "zh": "在 K 线上方买入；或指该 K 线高点处可能有买方。",
+      "en": "Buy Above or probably buyers at the high of the bar",
+      "cat": "entry",
+      "sec": 0
+    },
+    {
+      "abbr": "BB",
+      "zh": "在 K 线下方买入；或指该 K 线低点处可能有买方，并向下分批加仓。",
+      "en": "Buy Below, or probably buyers at the low of the bar and scaling in lower",
+      "cat": "entry",
+      "sec": 0
+    },
+    {
+      "abbr": "BDBU",
+      "zh": "先大跌、后大涨（Big Down, Big Up）。",
+      "en": "Big Down, Big Up",
+      "cat": "range",
+      "sec": 0
+    },
+    {
+      "abbr": "BDBUC",
+      "zh": "先大跌、后大涨，市场高度混乱，因此可能形成交易区间。",
+      "en": "Big Down, Big Up, big Confusion so trading range likely",
+      "cat": "range",
+      "sec": 0
+    },
+    {
+      "abbr": "BLSHS",
+      "zh": "低买高卖，只做剥头皮（Buy Low, Sell High, Scalp）。",
+      "en": "Buy Low, Sell High, Scalp",
+      "cat": "range",
+      "sec": 0
+    },
+    {
+      "abbr": "BO",
+      "zh": "突破（Breakout）。",
+      "en": "Breakout",
+      "cat": "breakout",
+      "sec": 0
+    },
+    {
+      "abbr": "BOM",
+      "zh": "突破模式，意味着当前处于交易区间：向上或向下突破成功的概率各约 50%，成功后大约会走出一个以交易区间高度为基准的测量移动；首次向上或向下突破有 50% 的概率反转。",
+      "en": "Breakout Mode means trading range. About 50% chance successful breakout up or down, and then about a measured move based on the height of trading range. 50% chance 1st breakout up or down will reverse",
+      "cat": "breakout",
+      "sec": 0
+    },
+    {
+      "abbr": "BP",
+      "zh": "突破回调（Breakout Pullback）。",
+      "en": "Breakout Pullback",
+      "cat": "breakout",
+      "sec": 0
+    },
+    {
+      "abbr": "BRN",
+      "zh": "大整数关口，如 2100、2200 这类整数价位。",
+      "en": "Big Round Number like 2100, 2200",
+      "cat": "level",
+      "sec": 0
+    },
+    {
+      "abbr": "BSB",
+      "zh": "买入信号 K 线（Buy Signal Bar）。",
+      "en": "Buy Signal Bar",
+      "cat": "bar",
+      "sec": 0
+    },
+    {
+      "abbr": "BT",
+      "zh": "突破回测（Breakout Test），或指“已买入”（Bought），具体含义视语境而定。",
+      "en": "Breakout Test or Bought, depending on context",
+      "cat": "breakout",
+      "sec": 0
+    },
+    {
+      "abbr": "BTC",
+      "zh": "收盘买入（Buy The Close，多头趋势）：交易者会在收于高点附近的阳线收盘时买入，或在该阳线上方买入。",
+      "en": "Buy The Close bull trend so traders will buy the close of bull bar closing near its high or buy above bull bar that closes near its high",
+      "cat": "trend",
+      "sec": 0
+    },
+    {
+      "abbr": "BUBD",
+      "zh": "先大涨、后大跌（Big Up, Big Down）。",
+      "en": "Big Up, Big Down",
+      "cat": "range",
+      "sec": 0
+    },
+    {
+      "abbr": "BUBDC",
+      "zh": "先大涨、后大跌，市场高度混乱，因此可能形成交易区间。",
+      "en": "Big Up, Big Down, big Confusion so trading range likely",
+      "cat": "range",
+      "sec": 0
+    },
+    {
+      "abbr": "BVT",
+      "zh": "买入真空：对阻力位的测试（Buy Vacuum test of resistance）。",
+      "en": "Buy Vacuum test of resistance",
+      "cat": "breakout",
+      "sec": 0
+    },
+    {
+      "abbr": "BX",
+      "zh": "买入高潮：一根或多根收于高点附近的大阳线。",
+      "en": "Buy Climax, one or more big bull bars closing near their highs",
+      "cat": "reversal",
+      "sec": 0
+    },
+    {
+      "abbr": "C",
+      "zh": "收盘价（Close）。",
+      "en": "Close",
+      "cat": "bar",
+      "sec": 0
+    },
+    {
+      "abbr": "CH",
+      "zh": "通道（Channel）。",
+      "en": "Channel",
+      "cat": "pattern",
+      "sec": 0
+    },
+    {
+      "abbr": "DB",
+      "zh": "双底（Double Bottom）；也指连续两根低点相同的 K 线。",
+      "en": "Double Bottom, or two consecutive bars with identical lows",
+      "cat": "pattern",
+      "sec": 0
+    },
+    {
+      "abbr": "DBL",
+      "zh": "失望的多头：在近期强势阳线买入的多头，因随后出现阴线而失望，可能在该阳线收盘附近卖出多头仓位，从而形成微型双顶并启动反转下跌。",
+      "en": "Disappointed Bulls, bulls who bought recent strong bull bar are disappointed by bear bar and might sell out of their longs around the close of that bull bar, which could create micro double top and start reversal down",
+      "cat": "reversal",
+      "sec": 0
+    },
+    {
+      "abbr": "DBR",
+      "zh": "失望的空头：在近期强势阴线卖出的空头，因随后出现阳线而失望，可能在该阴线收盘附近买回空头仓位，从而形成微型双底并启动反转上涨。",
+      "en": "Disappointed Bears, bears who sold recent strong bear bar are disappointed and might buy back their shorts around the close of that bear bar, which could create micro double bottom and start reversal up",
+      "cat": "reversal",
+      "sec": 0
+    },
+    {
+      "abbr": "DT",
+      "zh": "双顶（Double Top）；也指连续两根高点相同的 K 线。",
+      "en": "Double Top, or two consecutive bars with identical highs",
+      "cat": "pattern",
+      "sec": 0
+    },
+    {
+      "abbr": "EB",
+      "zh": "入场 K 线（Entry Bar）。",
+      "en": "Entry Bar",
+      "cat": "bar",
+      "sec": 1
+    },
+    {
+      "abbr": "EG",
+      "zh": "衰竭缺口：趋势末端、反转之前出现的任何类型缺口（只有事后才能确认）。",
+      "en": "Exhaustion Gap, a gap at any kind at the end of a trend, just before a reversal (only certain in hindsight)",
+      "cat": "gaps",
+      "sec": 1
+    },
+    {
+      "abbr": "EMA",
+      "zh": "20 周期指数移动平均线（20 bar Exponential Moving Average）。",
+      "en": "20 bar Exponential Moving Average",
+      "cat": "gaps",
+      "sec": 1
+    },
+    {
+      "abbr": "EOD",
+      "zh": "收盘 / 交易日结束（End of Day）。",
+      "en": "End of Day",
+      "cat": "session",
+      "sec": 1
+    },
+    {
+      "abbr": "ET",
+      "zh": "扩散三角形（Expanding Triangle）。",
+      "en": "Expanding Triangle",
+      "cat": "pattern",
+      "sec": 1
+    },
+    {
+      "abbr": "FBO",
+      "zh": "失败突破（Failed BreakOut）。",
+      "en": "Failed BreakOut",
+      "cat": "breakout",
+      "sec": 1
+    },
+    {
+      "abbr": "FF",
+      "zh": "最终旗形：通常是趋势之后出现的横向整理形态，其突破常常失败并反转。",
+      "en": "Final Flag, usually a horizontal pattern after a trend. The breakout often fails and reverses",
+      "cat": "pattern",
+      "sec": 1
+    },
+    {
+      "abbr": "FOMC",
+      "zh": "美联储联邦公开市场委员会会议及声明。",
+      "en": "Federal Open Market Committee meeting and announcement",
+      "cat": "session",
+      "sec": 1
+    },
+    {
+      "abbr": "FT",
+      "zh": "跟随（Follow Through）：入场后顺势延续的走势或 K 线。",
+      "en": "Follow Through",
+      "cat": "bar",
+      "sec": 1
+    },
+    {
+      "abbr": "G",
+      "zh": "缺口（Gap）。",
+      "en": "Gap",
+      "cat": "gaps",
+      "sec": 1
+    },
+    {
+      "abbr": "GB",
+      "zh": "缺口 K 线（Gap Bar）：与移动平均线之间留有缺口的 K 线。",
+      "en": "Gap Bar",
+      "cat": "gaps",
+      "sec": 1
+    },
+    {
+      "abbr": "GD",
+      "zh": "跳空低开（Gap Down）。",
+      "en": "Gap Down",
+      "cat": "gaps",
+      "sec": 1
+    },
+    {
+      "abbr": "GU",
+      "zh": "跳空高开（Gap Up）。",
+      "en": "Gap Up",
+      "cat": "gaps",
+      "sec": 1
+    },
+    {
+      "abbr": "GUB",
+      "zh": "放弃 K 线：一种突破 K 线，常常引发一波波段行情。",
+      "en": "Give-up Bar, breakout that often leads to a swing",
+      "cat": "breakout",
+      "sec": 1
+    },
+    {
+      "abbr": "GX",
+      "zh": "Globex 电子盘时段。",
+      "en": "Globex Session",
+      "cat": "session",
+      "sec": 1
+    },
+    {
+      "abbr": "GXH",
+      "zh": "Globex 时段最高价。",
+      "en": "Globex High",
+      "cat": "session",
+      "sec": 1
+    },
+    {
+      "abbr": "GXL",
+      "zh": "Globex 时段最低价。",
+      "en": "Globex Low",
+      "cat": "session",
+      "sec": 1
+    },
+    {
+      "abbr": "H",
+      "zh": "最高价（High），或当日最高价。",
+      "en": "High or High of Day",
+      "cat": "level",
+      "sec": 1
+    },
+    {
+      "abbr": "H1",
+      "zh": "多头行情中的单腿回调。",
+      "en": "One legged pullback in a bull move",
+      "cat": "entry",
+      "sec": 1
+    },
+    {
+      "abbr": "H2",
+      "zh": "多头行情中的两腿回调；也可指自下跌以来的第二次反转向上（双底的一种变体）。",
+      "en": "Two legged pullback in a bull move, but it can also be a 2nd reversal up from a selloff (variation of a double bottom)",
+      "cat": "entry",
+      "sec": 1
+    },
+    {
+      "abbr": "H3",
+      "zh": "多头行情中的三腿回调，通常意味着楔形多头旗形或楔形底。",
+      "en": "Three legged pullback in a bull move, which usually means a wedge bull flag or a wedge bottom",
+      "cat": "entry",
+      "sec": 1
+    },
+    {
+      "abbr": "H4",
+      "zh": "高 4：底部或多头旗形，即 4 腿的下跌通道，常见为连续的高 2 回调。",
+      "en": "High 4 bottom or bull flag, 4 legged bear channel, often consecutive High 2 pullbacks",
+      "cat": "entry",
+      "sec": 1
+    },
+    {
+      "abbr": "HFT",
+      "zh": "高频交易（High Frequency Trading）。",
+      "en": "High Frequency Trading",
+      "cat": "session",
+      "sec": 1
+    },
+    {
+      "abbr": "HH",
+      "zh": "更高的高点（Higher High）。",
+      "en": "Higher High",
+      "cat": "level",
+      "sec": 1
+    },
+    {
+      "abbr": "HL",
+      "zh": "更高的低点（Higher Low）。",
+      "en": "Higher Low",
+      "cat": "level",
+      "sec": 1
+    },
+    {
+      "abbr": "HOD",
+      "zh": "当日最高价（High of the Day）。",
+      "en": "High of the Day",
+      "cat": "level",
+      "sec": 1
+    },
+    {
+      "abbr": "HOY",
+      "zh": "昨日最高价（High of Yesterday）。",
+      "en": "High of Yesterday",
+      "cat": "level",
+      "sec": 1
+    },
+    {
+      "abbr": "HP",
+      "zh": "高概率（High Probability）。",
+      "en": "High Probability",
+      "cat": "risk",
+      "sec": 1
+    },
+    {
+      "abbr": "HSB",
+      "zh": "头肩底：在多头和空头市场中都可作为持续形态，有时也是反转形态。",
+      "en": "Head and Shoulders Bottom, a continuation pattern in both bull and bear markets that sometimes is a reversal pattern",
+      "cat": "pattern",
+      "sec": 1
+    },
+    {
+      "abbr": "HST",
+      "zh": "头肩顶：在多头和空头市场中都可作为持续形态（原文表述为 bull continuation pattern），有时也是反转形态。",
+      "en": "Head and Shoulders Top, a bull continuation pattern in both bull and bear markets that sometimes is a reversal pattern",
+      "cat": "pattern",
+      "sec": 1
+    },
+    {
+      "abbr": "ib",
+      "zh": "内包 K 线（孕线）：该 K 线的高点不高于前一根 K 线的高点，低点不低于前一根 K 线的低点。",
+      "en": "Inside bar, the high of the bar is at or below the high of the prior bar and the low is at or above the low of the prior bar",
+      "cat": "bar",
+      "sec": 2
+    },
+    {
+      "abbr": "ii",
+      "zh": "连续两根内包 K 线：处于突破模式，买入和卖出信号皆可。",
+      "en": "Consecutive inside bars, Breakout Mode, so both buy and sell signal",
+      "cat": "bar",
+      "sec": 2
+    },
+    {
+      "abbr": "iii",
+      "zh": "连续三根内包 K 线：处于突破模式，买入和卖出信号皆可。",
+      "en": "Three inside bars in a row, Breakout Mode, so both buy and sell signal",
+      "cat": "bar",
+      "sec": 2
+    },
+    {
+      "abbr": "ioi",
+      "zh": "内—外—内组合：外包 K 线被前后两根内包 K 线夹住。",
+      "en": "Outside bar surrounded by Inside bars",
+      "cat": "bar",
+      "sec": 2
+    },
+    {
+      "abbr": "ioii",
+      "zh": "外包 K 线之后连续出现内包 K 线：突破模式形态，买入和卖出信号 K 线皆可。",
+      "en": "Consecutive inside bars after an outside bar, Breakout Mode setup so both buy and sell signal bar",
+      "cat": "bar",
+      "sec": 2
+    },
+    {
+      "abbr": "L",
+      "zh": "最低价（Low），或当日最低价。",
+      "en": "Low or Low of Day",
+      "cat": "level",
+      "sec": 2
+    },
+    {
+      "abbr": "L1",
+      "zh": "空头行情中的单腿回调。",
+      "en": "One legged PullBack in a bear move",
+      "cat": "entry",
+      "sec": 2
+    },
+    {
+      "abbr": "L2",
+      "zh": "空头行情中的两腿回调；也可指自反弹以来的第二次反转向下（双顶的一种变体）。",
+      "en": "Two legged PullBack in a bear move, but it can also be a 2nd reversal down from a rally (variation of a double top)",
+      "cat": "entry",
+      "sec": 2
+    },
+    {
+      "abbr": "L3",
+      "zh": "空头行情中的三腿回调，通常意味着楔形空头旗形或楔形顶。",
+      "en": "Three legged PullBack in a bear move, which usually means a wedge bear flag or a wedge top",
+      "cat": "entry",
+      "sec": 2
+    },
+    {
+      "abbr": "L4",
+      "zh": "低 4：顶部或空头旗形，即 4 腿的上涨通道，常见为连续的低 2 回调。",
+      "en": "Low 4 top or bear flag, 4 legged bull channel, often consecutive Low 2 pullbacks",
+      "cat": "entry",
+      "sec": 2
+    },
+    {
+      "abbr": "LH",
+      "zh": "更低的高点（Lower High）。",
+      "en": "Lower High",
+      "cat": "level",
+      "sec": 2
+    },
+    {
+      "abbr": "LL",
+      "zh": "更低的低点（Lower Low）。",
+      "en": "Lower Low",
+      "cat": "level",
+      "sec": 2
+    },
+    {
+      "abbr": "LOD",
+      "zh": "当日最低价（Low of the Day）。",
+      "en": "Low of the Day",
+      "cat": "level",
+      "sec": 2
+    },
+    {
+      "abbr": "LOM",
+      "zh": "限价单市场：用限价单比用停止单更容易赚钱。空头大概率会在上方卖出，许多人越涨越加空；多头会在下方买入，许多人越跌越加多。双方都预期波动幅度有限，大多只做剥头皮。",
+      "en": "Limit Order Market so easier to make money with limit orders than with stop orders. Bears will probably sell above and many will scale in higher, and bulls will buy below and many will scale in lower. Both expect small moves and will mostly scalp",
+      "cat": "range",
+      "sec": 2
+    },
+    {
+      "abbr": "LOY",
+      "zh": "昨日最低价（Low of Yesterday）。",
+      "en": "Low of Yesterday",
+      "cat": "level",
+      "sec": 2
+    },
+    {
+      "abbr": "LP",
+      "zh": "低概率：只适合做波段，或者继续等待。",
+      "en": "Low Probability so swing only or wait",
+      "cat": "risk",
+      "sec": 2
+    },
+    {
+      "abbr": "MA",
+      "zh": "移动平均线（Moving Average）。",
+      "en": "Moving Average",
+      "cat": "gaps",
+      "sec": 2
+    },
+    {
+      "abbr": "MAG",
+      "zh": "均线缺口 K 线（Moving Average Gap Bar）。",
+      "en": "Moving Average Gap Bar",
+      "cat": "gaps",
+      "sec": 2
+    },
+    {
+      "abbr": "MDB",
+      "zh": "微型双底（Micro Double Bottom）。",
+      "en": "Micro Double Bottom",
+      "cat": "pattern",
+      "sec": 2
+    },
+    {
+      "abbr": "MDR",
+      "zh": "午间反转：在交易日中段发生的反转，有时恰好出现在第 40 或 41 根 K 线，有时会导致当日剩余时间走出相反趋势。",
+      "en": "Midday reversal is a reversal in the middle of the day, sometimes exactly at bar 40 or 41, and sometimes leads to opposite trend for rest of day",
+      "cat": "reversal",
+      "sec": 2
+    },
+    {
+      "abbr": "MDT",
+      "zh": "微型双顶（Micro Double Top）。",
+      "en": "Micro Double Top",
+      "cat": "pattern",
+      "sec": 2
+    },
+    {
+      "abbr": "MG",
+      "zh": "测量缺口：可能引发测量移动的任何类型缺口（只有事后才能确认）。",
+      "en": "Measuring Gap, a gap of any kind that can lead to a measured move (only certain in hindsight)",
+      "cat": "gaps",
+      "sec": 2
+    },
+    {
+      "abbr": "MGA",
+      "zh": "上方磁吸位（Magnet Above）。",
+      "en": "Magnet Above",
+      "cat": "level",
+      "sec": 2
+    },
+    {
+      "abbr": "MGB",
+      "zh": "下方磁吸位（Magnet Below）。",
+      "en": "Magnet Below",
+      "cat": "level",
+      "sec": 2
+    },
+    {
+      "abbr": "MGN",
+      "zh": "磁吸位（Magnet）。",
+      "en": "Magnet",
+      "cat": "level",
+      "sec": 2
+    },
+    {
+      "abbr": "MM",
+      "zh": "测量移动（Measured Move）。",
+      "en": "Measured Move",
+      "cat": "level",
+      "sec": 2
+    },
+    {
+      "abbr": "MP",
+      "zh": "中点（Midpoint）。",
+      "en": "Midpoint",
+      "cat": "level",
+      "sec": 2
+    },
+    {
+      "abbr": "MRV",
+      "zh": "小趋势反转：更可能演变为交易区间或回调，而非相反趋势。",
+      "en": "Minor Trend Reversal so trading range or pullback more likely than opposite trend",
+      "cat": "reversal",
+      "sec": 2
+    },
+    {
+      "abbr": "MTR",
+      "zh": "主要趋势反转（Major Trend Reversal）。",
+      "en": "Major Trend Reversal",
+      "cat": "reversal",
+      "sec": 2
+    },
+    {
+      "abbr": "MW",
+      "zh": "微型楔形：仅由 3–4 根 K 线构成的楔形。",
+      "en": "MicroWedge, a wedge formed by only 3 – 4 bars",
+      "cat": "pattern",
+      "sec": 2
+    },
+    {
+      "abbr": "NL",
+      "zh": "颈线（NeckLine）。",
+      "en": "NeckLine",
+      "cat": "pattern",
+      "sec": 2
+    },
+    {
+      "abbr": "NW",
+      "zh": "嵌套楔形：第三腿本身是一个更小的楔形。",
+      "en": "Nested Wedge, 3rd leg is smaller wedge",
+      "cat": "pattern",
+      "sec": 2
+    },
+    {
+      "abbr": "OB",
+      "zh": "外包 K 线：高点不低于前一根 K 线的高点，低点不高于前一根 K 线的低点。",
+      "en": "Outside bar, the high is at or above the high of the prior bar and the low is at or below the low",
+      "cat": "bar",
+      "sec": 3
+    },
+    {
+      "abbr": "OD",
+      "zh": "外包阴线：高点不低于前一根 K 线高点、低点不高于前一根 K 线低点，且收盘价低于开盘价。",
+      "en": "Outside down bar, which means its high is at or above the high of the prior bar and its low is at or below the low of the prior bar and its close is below the open",
+      "cat": "bar",
+      "sec": 3
+    },
+    {
+      "abbr": "ODD",
+      "zh": "外包下跌日：从昨日高点上方反转向下，并一路跌至昨日低点下方。",
+      "en": "Outside Down Day, which means a reversal down from above yesterdays high to below yesterdays low",
+      "cat": "range",
+      "sec": 3
+    },
+    {
+      "abbr": "OO",
+      "zh": "连续外包 K 线：处于突破模式，买入和卖出信号皆可。在多头趋势中可能是顶部或多头旗形；在空头趋势中可能是底部或空头旗形。",
+      "en": "Consecutive outside bars, Breakout Mode, so both Buy and Sell signal. In a bull trend, it can be top or bull flag. In a bear trend, it can be bottom or bear flag",
+      "cat": "bar",
+      "sec": 3
+    },
+    {
+      "abbr": "OOD",
+      "zh": "当日开盘价（Open of Day）。",
+      "en": "Open of Day",
+      "cat": "session",
+      "sec": 3
+    },
+    {
+      "abbr": "ORV",
+      "zh": "开盘反转（Opening Reversal）。",
+      "en": "Opening Reversal",
+      "cat": "reversal",
+      "sec": 3
+    },
+    {
+      "abbr": "ORVD",
+      "zh": "开盘反转向下（Opening Reversal Down）。",
+      "en": "Opening Reversal Down",
+      "cat": "reversal",
+      "sec": 3
+    },
+    {
+      "abbr": "ORVU",
+      "zh": "开盘反转向上（Opening Reversal Up）。",
+      "en": "Opening Reversal Up",
+      "cat": "reversal",
+      "sec": 3
+    },
+    {
+      "abbr": "OU",
+      "zh": "外包阳线：高点不低于前一根 K 线高点、低点不高于前一根 K 线低点，且收盘价高于开盘价。",
+      "en": "Outside up bar, which means its high is at or above the high of the prior bar and its low is at or below the low of the prior bar and its close is above the open",
+      "cat": "bar",
+      "sec": 3
+    },
+    {
+      "abbr": "OUD",
+      "zh": "外包上涨日：从昨日低点下方反转向上，并一路涨至昨日高点上方。",
+      "en": "Outside Up Day, which means a reversal up from below yesterdays low to above yesterdays high",
+      "cat": "range",
+      "sec": 3
+    },
+    {
+      "abbr": "OW",
+      "zh": "当周开盘价（Open of Week）。",
+      "en": "Open of Week",
+      "cat": "session",
+      "sec": 3
+    },
+    {
+      "abbr": "P",
+      "zh": "概率（Probability）。",
+      "en": "Probability",
+      "cat": "risk",
+      "sec": 3
+    },
+    {
+      "abbr": "PB",
+      "zh": "回调（Pullback）。",
+      "en": "Pullback",
+      "cat": "entry",
+      "sec": 3
+    },
+    {
+      "abbr": "PBX",
+      "zh": "抛物线式买入高潮（Parabolic Buy Climax）。",
+      "en": "Parabolic Buy Climax",
+      "cat": "reversal",
+      "sec": 3
+    },
+    {
+      "abbr": "PH",
+      "zh": "可能的高点（日内高点或摆动高点），是合理的做空形态。由于属于反转型交易，概率并不高，因此按波段交易处理。",
+      "en": "Possible High of day or swing high, reasonable sell setup. Since it is a reversal trade, it is not high probability so it is a swing setup",
+      "cat": "entry",
+      "sec": 3
+    },
+    {
+      "abbr": "PL",
+      "zh": "可能的低点（日内低点或摆动低点），是合理的做多形态。由于属于反转型交易，概率并不高，因此按波段交易处理。",
+      "en": "Possible Low of day or swing low, reasonable buy setup. Since it is a reversal trade, it is not high probability so it is a swing setup",
+      "cat": "entry",
+      "sec": 3
+    },
+    {
+      "abbr": "PSX",
+      "zh": "抛物线式卖出高潮（Parabolic Sell Climax）。",
+      "en": "Parabolic Sell Climax",
+      "cat": "reversal",
+      "sec": 3
+    },
+    {
+      "abbr": "PT",
+      "zh": "目标盈利位 / 止盈目标（Profit Target）。",
+      "en": "Profit Target",
+      "cat": "risk",
+      "sec": 3
+    },
+    {
+      "abbr": "PTG",
+      "zh": "获利了结（Profit Taking）。",
+      "en": "Profit Taking",
+      "cat": "risk",
+      "sec": 3
+    },
+    {
+      "abbr": "PW",
+      "zh": "抛物线楔形（Parabolic Wedge）。",
+      "en": "Parabolic Wedge",
+      "cat": "pattern",
+      "sec": 3
+    },
+    {
+      "abbr": "RB",
+      "zh": "反转 K 线（Reversal Bar）。",
+      "en": "Reversal Bar",
+      "cat": "bar",
+      "sec": 3
+    },
+    {
+      "abbr": "REV",
+      "zh": "反转（Reversal）。",
+      "en": "Reversal",
+      "cat": "reversal",
+      "sec": 3
+    },
+    {
+      "abbr": "REVD",
+      "zh": "反转向下（Reversal Down）。",
+      "en": "Reversal Down",
+      "cat": "reversal",
+      "sec": 3
+    },
+    {
+      "abbr": "REVU",
+      "zh": "反转向上（Reversal Up）。",
+      "en": "Reversal Up",
+      "cat": "reversal",
+      "sec": 3
+    },
+    {
+      "abbr": "RR",
+      "zh": "风险回报，或风险回报比：最简单的理解是止损空间与盈利目标空间之比。",
+      "en": "Risk Reward, or Risk Reward Ratio, most easily thought of as the size of your stop compared to the size of your profit target",
+      "cat": "risk",
+      "sec": 3
+    },
+    {
+      "abbr": "RS",
+      "zh": "阻力（Resistance）。",
+      "en": "Resistance",
+      "cat": "level",
+      "sec": 3
+    },
+    {
+      "abbr": "S",
+      "zh": "卖出或做空（Sell / Short），具体含义视语境而定。",
+      "en": "Sell or Short, depending on context",
+      "cat": "entry",
+      "sec": 4
+    },
+    {
+      "abbr": "SA",
+      "zh": "上方有卖方；或指该 K 线高点处可能有卖方，并向上分批加仓。",
+      "en": "Sellers Above, or probably sellers at the high of the bar and scaling in higher",
+      "cat": "entry",
+      "sec": 4
+    },
+    {
+      "abbr": "SB",
+      "zh": "下方有卖方；或指该 K 线低点处可能有卖方。",
+      "en": "Sellers Below or probably sellers at the low of the bar",
+      "cat": "entry",
+      "sec": 4
+    },
+    {
+      "abbr": "SBL",
+      "zh": "分批加仓的多头（Scale in Bulls）。",
+      "en": "Scale in Bulls",
+      "cat": "risk",
+      "sec": 4
+    },
+    {
+      "abbr": "SBR",
+      "zh": "分批加仓的空头（Scale in Bears）。",
+      "en": "Scale in Bears",
+      "cat": "risk",
+      "sec": 4
+    },
+    {
+      "abbr": "SCB",
+      "zh": "高潮—通道底（尖峰与通道底）。",
+      "en": "Spike and Channel Bottom",
+      "cat": "pattern",
+      "sec": 4
+    },
+    {
+      "abbr": "SCT",
+      "zh": "高潮—通道顶（尖峰与通道顶）。",
+      "en": "Spike and Channel Top",
+      "cat": "pattern",
+      "sec": 4
+    },
+    {
+      "abbr": "SH",
+      "zh": "摆动高点（Swing High）。",
+      "en": "Swing High",
+      "cat": "level",
+      "sec": 4
+    },
+    {
+      "abbr": "SL",
+      "zh": "摆动低点（Swing Low）。",
+      "en": "Swing Low",
+      "cat": "level",
+      "sec": 4
+    },
+    {
+      "abbr": "SP",
+      "zh": "支撑（Support）。",
+      "en": "Support",
+      "cat": "level",
+      "sec": 4
+    },
+    {
+      "abbr": "SSB",
+      "zh": "卖出信号 K 线（Sell Signal Bar）。",
+      "en": "Sell Signal Bar",
+      "cat": "bar",
+      "sec": 4
+    },
+    {
+      "abbr": "STC",
+      "zh": "收盘卖出（Sell The Close，空头趋势）：交易者会在收于低点附近的阴线收盘时卖出，或在该阴线下方卖出。",
+      "en": "Sell The Close bear trend so traders will sell the close of bear bar closing near its low or sell below bear bar that closes near its low",
+      "cat": "trend",
+      "sec": 4
+    },
+    {
+      "abbr": "SVT",
+      "zh": "卖出真空：对支撑位的测试（Sell Vacuum test of support）。",
+      "en": "Sell Vacuum test of support",
+      "cat": "breakout",
+      "sec": 4
+    },
+    {
+      "abbr": "SX",
+      "zh": "卖出高潮：一根或多根收于低点附近的大阴线。",
+      "en": "Sell Climax, one or more big bear bars closing near their lows",
+      "cat": "reversal",
+      "sec": 4
+    },
+    {
+      "abbr": "TBTL",
+      "zh": "十根 K 线、两腿回调（Ten Bars, Two Legs correction）。",
+      "en": "Ten Bars, Two Legs correction",
+      "cat": "entry",
+      "sec": 4
+    },
+    {
+      "abbr": "TE",
+      "zh": "交易者方程：成功概率 × 回报 必须大于 失败概率 × 风险。",
+      "en": "Traders Equation (need chance of success times the reward greater than chance of loss times the risk)",
+      "cat": "risk",
+      "sec": 4
+    },
+    {
+      "abbr": "TGA",
+      "zh": "上方目标位（Target Above）。",
+      "en": "Target Above",
+      "cat": "level",
+      "sec": 4
+    },
+    {
+      "abbr": "TGB",
+      "zh": "下方目标位（Target Below）。",
+      "en": "Target Below",
+      "cat": "level",
+      "sec": 4
+    },
+    {
+      "abbr": "TL",
+      "zh": "趋势线（Trendline）。",
+      "en": "Trendline",
+      "cat": "level",
+      "sec": 4
+    },
+    {
+      "abbr": "TR",
+      "zh": "交易区间（Trading Range）。",
+      "en": "Trading Range",
+      "cat": "range",
+      "sec": 4
+    },
+    {
+      "abbr": "TRD",
+      "zh": "交易区间日（Trading Range Day）。",
+      "en": "Trading Range Day",
+      "cat": "range",
+      "sec": 4
+    },
+    {
+      "abbr": "TRES",
+      "zh": "趋势恢复（Trend Resumption）。",
+      "en": "Trend Resumption",
+      "cat": "trend",
+      "sec": 4
+    },
+    {
+      "abbr": "TRESD",
+      "zh": "趋势恢复（向下）。",
+      "en": "Trend Resumption Down",
+      "cat": "trend",
+      "sec": 4
+    },
+    {
+      "abbr": "TRESU",
+      "zh": "趋势恢复（向上）。",
+      "en": "Trend Resumption Up",
+      "cat": "trend",
+      "sec": 4
+    },
+    {
+      "abbr": "TREV",
+      "zh": "趋势反转（Trend Reversal）。",
+      "en": "Trend Reversal",
+      "cat": "reversal",
+      "sec": 4
+    },
+    {
+      "abbr": "TREVD",
+      "zh": "趋势反转（向下）。",
+      "en": "Trend Reversal Down",
+      "cat": "reversal",
+      "sec": 4
+    },
+    {
+      "abbr": "TREVU",
+      "zh": "趋势反转（向上）。",
+      "en": "Trend Reversal Up",
+      "cat": "reversal",
+      "sec": 4
+    },
+    {
+      "abbr": "TRI",
+      "zh": "三角形：包含 5 次或以上反转的交易区间——或为 2 个更高的低点加 1 个更低的高点，或为 1 个更高的低点加 2 个更低的高点。向上或向下突破的概率各约 50%，首次突破失败的概率也是 50%，属于突破模式。",
+      "en": "Triangle means trading range with 5 or more reversals with either 2 higher lows and 1 lower high or 1 higher low and 2 lower highs. 50% chance breakout up or down, and 50% chance 1st breakout fails, Breakout Mode",
+      "cat": "pattern",
+      "sec": 4
+    },
+    {
+      "abbr": "TRO",
+      "zh": "区间开盘：多数情况下是限价单市场，并处于突破模式。多头会寻找双底或楔形底，然后期待波段上涨；空头则希望出现双顶或楔形顶，然后期待波段下跌。",
+      "en": "Trading Range Open so mostly a limit order market and Breakout Mode. The bulls will look for a double bottom or wedge bottom and then a swing up. The bears want a double top or wedge top and then a swing down",
+      "cat": "range",
+      "sec": 4
+    },
+    {
+      "abbr": "TTR",
+      "zh": "窄幅交易区间：属于限价单市场，用停止单做剥头皮很不友好，大多数交易者应当等待。",
+      "en": "Tight Trading Range, limit order market, bad for scalping with stop orders. Most traders should wait",
+      "cat": "range",
+      "sec": 4
+    },
+    {
+      "abbr": "TTRD",
+      "zh": "趋势性交易区间日（Trending Trading Range Day）。",
+      "en": "Trending Trading Range Day",
+      "cat": "range",
+      "sec": 4
+    },
+    {
+      "abbr": "TTRDD",
+      "zh": "趋势性交易区间日（向下）。",
+      "en": "Trending Trading Range Day down",
+      "cat": "range",
+      "sec": 4
+    },
+    {
+      "abbr": "TTRDU",
+      "zh": "趋势性交易区间日（向上）。",
+      "en": "Trending Trading Range Day up",
+      "cat": "range",
+      "sec": 4
+    },
+    {
+      "abbr": "TW",
+      "zh": "截断楔形（Truncated Wedge）。",
+      "en": "Truncated Wedge",
+      "cat": "pattern",
+      "sec": 4
+    },
+    {
+      "abbr": "W",
+      "zh": "楔形或任何类似形态，例如任何三推（3 push）形态。",
+      "en": "Wedge or anything similar, like any 3 push pattern",
+      "cat": "pattern",
+      "sec": 4
+    }
+  ]
+}
